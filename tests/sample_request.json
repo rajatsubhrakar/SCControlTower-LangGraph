@@ -1,0 +1,13 @@
+{
+  "user_id": "u001",
+  "user_role": "store_manager",
+  "jurisdiction": "CA",
+  "user_request": "Customer email john@gmail.com wants to buy 3 laptops. What return policy guidance applies?",
+  "product_name": "laptop",
+  "quantity": 3,
+  "target_currency": "INR",
+  "origin_zip": "75078",
+  "destination_zip": "10001",
+  "service_level": "EXPRESS",
+  "create_order_flag": true
+}

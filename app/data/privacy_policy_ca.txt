@@ -1,0 +1,6 @@
+California Customer Privacy Policy Guidance
+
+Customer personal information includes email, phone number, address, loyalty ID, and payment references.
+AI-generated responses must not expose customer PII.
+Customer privacy requests may include access, deletion, correction, and opt-out workflows.
+High-risk privacy questions should be escalated to the Privacy Office.

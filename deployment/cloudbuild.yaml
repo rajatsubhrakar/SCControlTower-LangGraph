@@ -1,0 +1,32 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - us-central1-docker.pkg.dev/$PROJECT_ID/retail-ai/retail-enterprise-langgraph-agent:$COMMIT_SHA
+      - .
+
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - us-central1-docker.pkg.dev/$PROJECT_ID/retail-ai/retail-enterprise-langgraph-agent:$COMMIT_SHA
+
+  - name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - retail-enterprise-langgraph-agent
+      - --image
+      - us-central1-docker.pkg.dev/$PROJECT_ID/retail-ai/retail-enterprise-langgraph-agent:$COMMIT_SHA
+      - --region
+      - us-central1
+      - --platform
+      - managed
+      - --allow-unauthenticated
+      - --memory
+      - 2Gi
+      - --cpu
+      - "2"
+      - --set-env-vars
+      - GCP_PROJECT_ID=$PROJECT_ID,GCP_LOCATION=us-central1

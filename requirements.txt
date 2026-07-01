@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+google-genai
+google-cloud-bigquery
+google-cloud-aiplatform
+google-cloud-storage
+langgraph
+langchain
+langchain-text-splitters
